@@ -9,3 +9,4 @@ This event occurs when a card deals damage directly.
 |[Coal Roarkwin](https://play.plaidhatgames.com/ashes/card/coal-roarkwin)|☑|☐|☐|
 |[Jessa Na Ni](https://play.plaidhatgames.com/ashes/card/jessa-na-ni)|☑|☐|☐|
 |[Abundance](https://play.plaidhatgames.com/ashes/card/abundance)|☑|☐|☐|
+|[Anchornaut](https://play.plaidhatgames.com/ashes/card/anchornaut)|☐|☑|☑|
