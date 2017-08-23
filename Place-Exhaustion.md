@@ -11,3 +11,4 @@ This event occurs when a card places an exhaustion token
 |[Anchornaut](https://play.plaidhatgames.com/ashes/card/anchornaut)|☐|☑|☐|☑|
 |[Blackcloud Ninja](https://play.plaidhatgames.com/ashes/card/blackcloud-ninja)|☐|☐|☑|☑|
 |[Blood Chains](https://play.plaidhatgames.com/ashes/card/blood-chains)|☐|☑|☐|☑|
+|[Blue Jaguar](https://play.plaidhatgames.com/ashes/card/blue-jaguar)|☐|☑|☐|☐|
