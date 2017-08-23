@@ -1,9 +1,10 @@
 # Alter Dice #
-This event occurs when dice are altered
+This event occurs when dice are altered, by changing sides or changing exhaustion states
 
 ## Triggered By ##
 |Card|Friendly|Enemy|
 |----|-----------|----|
 |[Orrick Gilstream](https://play.plaidhatgames.com/ashes/card/orrick-gilstream)|☑|☐|
 |[Victoria Glassfire](https://play.plaidhatgames.com/ashes/card/victoria-glassfire)|☑|☐|
+|[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☐|☑|
 
