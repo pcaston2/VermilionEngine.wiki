@@ -1,4 +1,4 @@
-# Deal Damage #
+# Remove Exhaustion #
 This event occurs when a card removes an exhaustion token
 
 ## Triggered By ##
