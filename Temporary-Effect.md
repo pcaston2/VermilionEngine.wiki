@@ -4,7 +4,8 @@ This event occurs when a card receives a temporary effect
 Temporary effects are applied during a players turn, and lasts for the remainder of the turn.
 
 ## Triggered By ##
-|Card|Ready|Phoenixborn|Action|Reaction|Targeted|
-|----|-----|-----------|------|--------|--------|
-|[Lulu Firststone](https://play.plaidhatgames.com/ashes/card/lulu-firststone)|☐|☑|☐|☐|☐|
-|[Maeoni Viper](https://play.plaidhatgames.com/ashes/card/maeoni-viper)|☐|☑|☐|☐|☑|
+|Card|Ready|Phoenixborn|Unit|Action|Reaction|Targeted|
+|----|-----|-----------|----|------|--------|--------|
+|[Lulu Firststone](https://play.plaidhatgames.com/ashes/card/lulu-firststone)|☐|☑|☐|☐|☐|☐|
+|[Maeoni Viper](https://play.plaidhatgames.com/ashes/card/maeoni-viper)|☐|☑|☐|☐|☐|☑|
+|[Beast Tamer](https://play.plaidhatgames.com/ashes/card/beast-tamer)|☐|☐|☑|☐|☐|☐|
