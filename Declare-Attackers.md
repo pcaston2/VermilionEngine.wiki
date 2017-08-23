@@ -1,0 +1,7 @@
+# Declare Attackers #
+This event occurs when attackers are declared
+
+## Triggers ##
+|Card|Enemy|Friendly|
+|----|-----|--------|
+|[Beast Tamer](https://play.plaidhatgames.com/ashes/card/beast-tamer)|☐|☑|
