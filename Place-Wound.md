@@ -6,3 +6,4 @@ This event occurs when a card places wound tokens
 |----|-----------|----|-----|--------|
 |[Odette Diamondcrest](https://play.plaidhatgames.com/ashes/card/odette-diamondcrest)|☐|☑|☐|☑|
 |[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☑|☐|☐|☑|
+|[Blood Archer](https://play.plaidhatgames.com/ashes/card/blood-archer)|☐|☑|☐|☐|
