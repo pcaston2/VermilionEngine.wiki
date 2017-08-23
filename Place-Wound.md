@@ -5,3 +5,4 @@ This event occurs when a card places wound tokens
 |Card|Phoenixborn|Unit|Ready|Targeted|
 |----|-----------|----|-----|--------|
 |[Odette Diamondcrest](https://play.plaidhatgames.com/ashes/card/odette-diamondcrest)|☐|☑|☐|☑|
+|[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☑|☐|☐|☑|
