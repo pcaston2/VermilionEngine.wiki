@@ -1,5 +1,5 @@
 # Destroy Unit #
-This event occurs when a card or ability destroys a unit
+This event occurs when a card destroys a unit
 
 ## Triggered By ##
 |Card|Friendly|Enemy|
