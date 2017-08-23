@@ -9,3 +9,4 @@ This event occurs when a card places an exhaustion token
 |[Namine Hymntide](https://play.plaidhatgames.com/ashes/card/namine-hymntide)|☑|☐|☐|☑|
 |[Noah Redmoon](https://play.plaidhatgames.com/ashes/card/noah-redmoon)|☐|☐|☑|☑|
 |[Anchornaut](https://play.plaidhatgames.com/ashes/card/anchornaut)|☐|☑|☐|☑|
+|[Blackcloud Ninja](https://play.plaidhatgames.com/ashes/card/blackcloud-ninja)|☐|☐|☑|☑|
