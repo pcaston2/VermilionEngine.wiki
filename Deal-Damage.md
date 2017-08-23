@@ -1,8 +1,6 @@
 # Deal Damage #
 This event occurs when a card deals damage directly.
 
-In some cases, the damage may be targeted and could be treated differently as a result
-
 ## Triggered By ##
 |Card|Phoenixborn|Unit|Targeted|
 |----|-----------|----|--------|
