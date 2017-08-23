@@ -1,10 +1,7 @@
 # Place Exhaustion #
-This event occurs when a card deals damage directly.
+This event occurs when a card places an exhaustion token
 
 ## Triggered By ##
-|Card|Phoenixborn|Unit|Targeted|
-|----|-----------|----|--------|
-|[Aradel Summergaard](https://play.plaidhatgames.com/ashes/card/aradel-summergaard)|☐|☑|☑|
-|[Brennen Blackcloud](https://play.plaidhatgames.com/ashes/card/brennen-blackcloud)|☑|☑|☑|
-|[Coal Roarkwin](https://play.plaidhatgames.com/ashes/card/coal-roarkwin)|☑|☐|☐|
-|[Jessa Na Ni](https://play.plaidhatgames.com/ashes/card/jessa-na-ni)|☑|☐|☐|
+|Card|Phoenixborn|Unit|Ready|
+|----|-----------|----|-----|
+|[Maeoni Viper](https://play.plaidhatgames.com/ashes/card/maeoni-viper)|☐|☑|☐|
