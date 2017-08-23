@@ -5,3 +5,4 @@ This event occurs when a card deals damage (but is not [[targeted|Deal Damage Ta
 |Card|Phoenixborn|Unit|
 |----|-----------|----|
 |[Coal Roarkwin](https://play.plaidhatgames.com/ashes/card/coal-roarkwin)|☑|☐|
+|[Jessa Na Ni](https://play.plaidhatgames.com/ashes/card/jessa-na-ni)|☑|☐|
