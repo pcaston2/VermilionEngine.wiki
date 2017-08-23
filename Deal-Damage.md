@@ -10,3 +10,4 @@ This event occurs when a card deals damage directly.
 |[Jessa Na Ni](https://play.plaidhatgames.com/ashes/card/jessa-na-ni)|☑|☐|☐|
 |[Abundance](https://play.plaidhatgames.com/ashes/card/abundance)|☑|☐|☐|
 |[Anchornaut](https://play.plaidhatgames.com/ashes/card/anchornaut)|☐|☑|☑|
+|[Blackcloud Ninja](https://play.plaidhatgames.com/ashes/card/blackcloud-ninja)|☐|☑|☑|
