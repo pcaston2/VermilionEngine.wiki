@@ -1,6 +1,8 @@
 # Temporary Effect #
 This event occurs when a card receives a temporary effect
 
+Temporary effects are applied during a players turn, and lasts for the remainder of the turn.
+
 ## Triggered By ##
 |Card|Ready|Phoenixborn|Action|Reaction|Targeted|
 |----|-----|-----------|------|--------|--------|
