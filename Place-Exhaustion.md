@@ -7,3 +7,4 @@ This event occurs when a card places an exhaustion token
 |[Maeoni Viper](https://play.plaidhatgames.com/ashes/card/maeoni-viper)|☑|☐|☐|☐|
 |[Namine Hymntide](https://play.plaidhatgames.com/ashes/card/namine-hymntide)|☑|☐|☐|☐|
 |[Namine Hymntide](https://play.plaidhatgames.com/ashes/card/namine-hymntide)|☑|☐|☐|☑|
+|[Noah Redmoon](https://play.plaidhatgames.com/ashes/card/noah-redmoon)|☐|☐|☑|☑|
