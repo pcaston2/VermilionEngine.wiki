@@ -12,3 +12,4 @@ This event occurs when a card deals damage directly.
 |[Anchornaut](https://play.plaidhatgames.com/ashes/card/anchornaut)|☐|☑|☑|
 |[Blackcloud Ninja](https://play.plaidhatgames.com/ashes/card/blackcloud-ninja)|☐|☑|☑|
 |[Blood Puppet](https://play.plaidhatgames.com/ashes/card/blood-puppet)|☐|☑|☐|
+|[Blood Transfer](https://play.plaidhatgames.com/ashes/card/blood-transfer)|☐|☑|☑|
