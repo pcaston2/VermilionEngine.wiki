@@ -1,4 +1,4 @@
-# Place Wound#
+# Place Wound #
 This event occurs when a card places wound tokens
 
 ## Triggered By ##
