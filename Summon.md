@@ -1,0 +1,1 @@
+https://play.plaidhatgames.com/ashes/card/leo-sunshadow
