@@ -2,7 +2,8 @@
 This event occurs when a card causes card draw
 
 ## Triggered By ##
-|Card|
-|----|
-|[Namine Hymntide](https://play.plaidhatgames.com/ashes/card/namine-hymntide)|
-|[Saria Guideman](https://play.plaidhatgames.com/ashes/card/saria-guideman)|
+|Card|Friendly|Enemy|
+|----|--------|-----|
+|[Namine Hymntide](https://play.plaidhatgames.com/ashes/card/namine-hymntide)☑|☐|
+|[Saria Guideman](https://play.plaidhatgames.com/ashes/card/saria-guideman)|☑|☐|
+|[Abundance](https://play.plaidhatgames.com/ashes/card/abundance)|☑|☑|
