@@ -2,9 +2,9 @@
 This event occurs when a card places wound tokens
 
 ## Triggered By ##
-|Card|Phoenixborn|Unit|Ready|Targeted|
-|----|-----------|----|-----|--------|
-|[Odette Diamondcrest](https://play.plaidhatgames.com/ashes/card/odette-diamondcrest)|☐|☑|☐|☑|
-|[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☑|☐|☐|☑|
-|[Blood Archer](https://play.plaidhatgames.com/ashes/card/blood-archer)|☐|☑|☐|☐|
-|[Blood Puppet](https://play.plaidhatgames.com/ashes/card/blood-puppet)|☑|☐|☐|☐|
+|Card|Phoenixborn|Unit|Targeted|
+|----|-----------|----|--------|
+|[Odette Diamondcrest](https://play.plaidhatgames.com/ashes/card/odette-diamondcrest)|☐|☑|☑|
+|[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☑|☐|☑|
+|[Blood Archer](https://play.plaidhatgames.com/ashes/card/blood-archer)|☐|☑|☐|
+|[Blood Puppet](https://play.plaidhatgames.com/ashes/card/blood-puppet)|☑|☐|☐|
