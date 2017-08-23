@@ -5,3 +5,4 @@ This event occurs when a card is altered through an alteration card
 |Card|Friendly|Enemy|Target|
 |----|--------|-----|------|
 |[Rin Northfell](https://play.plaidhatgames.com/ashes/card/rin-northfell)|☑|☐|☑|
+|[Amplify](https://play.plaidhatgames.com/ashes/card/amplify)|☑|☑|☐|
