@@ -1,0 +1,7 @@
+# Attach Alteration #
+This event occurs when a card is altered through an alteration card
+
+## Triggered By ##
+|Card|Friendly|Enemy|Target|
+|----|--------|-----|------|
+|[Rin Northfell](https://play.plaidhatgames.com/ashes/card/rin-northfell)|☑|☐|☑|
