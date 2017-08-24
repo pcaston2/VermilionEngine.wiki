@@ -6,6 +6,8 @@ This event occurs when a card is altered through an alteration card
 |----|--------|-----|------|
 |[Rin Northfell](https://play.plaidhatgames.com/ashes/card/rin-northfell)|☑|☐|☑|
 |[Amplify](https://play.plaidhatgames.com/ashes/card/amplify)|☑|☑|☐|
+|[Body Inversion](https://play.plaidhatgames.com/ashes/card/body-inversion)|☑|☑|☐|
+|[Bring Forth](https://play.plaidhatgames.com/ashes/card/bring-forth)|☑|☑|☐|
 
 ##  Triggers ##
 |Card|
