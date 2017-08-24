@@ -8,5 +8,4 @@ This event occurs when a card causes card discards
 |[Saria Guideman](https://play.plaidhatgames.com/ashes/card/saria-guideman)|☑|☐|☐|☑|
 |[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☐|☑|☑|☑|
 |[Chant of Protection](https://play.plaidhatgames.com/ashes/card/chant-protection)|☐|☑|☐|☐|
-
 |[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☐|☑|☐|☐|
