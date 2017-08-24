@@ -7,4 +7,4 @@ This event occurs when dice are altered, by changing sides or changing exhaustio
 |[Orrick Gilstream](https://play.plaidhatgames.com/ashes/card/orrick-gilstream)|☑|☐|
 |[Victoria Glassfire](https://play.plaidhatgames.com/ashes/card/victoria-glassfire)|☑|☐|
 |[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☐|☑|
-
+|[Body Inversion](https://play.plaidhatgames.com/ashes/card/body-inversion)|☑|☐|
