@@ -5,3 +5,4 @@ This event occurs when a card removes a wound token
 |Card|Phoenixborn|Unit|Targeted|
 |----|-----------|----|--------|
 |[Blood Transfer](https://play.plaidhatgames.com/ashes/card/blood-transfer)|☑|☑|☐|
+|[Butterfly Monk](https://play.plaidhatgames.com/ashes/card/butterfly-monk)|☐|☑|☐|
