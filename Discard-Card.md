@@ -10,3 +10,4 @@ This event occurs when a card causes discards
 |[Chant of Protection](https://play.plaidhatgames.com/ashes/card/chant-protection)|☐|☑|☐|☐|☐|
 |[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☐|☑|☐|☐|☐|
 |[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☐|☐|☑|☐|☑|
+|[Empower](https://play.plaidhatgames.com/ashes/card/empower)|☐|☑|☐|☐|☑|
