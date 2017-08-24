@@ -5,3 +5,4 @@ This event occurs when status tokens are placed
 |Card|Phoenixborn|Unit|Ready|Targeted|
 |----|-----------|----|-----|--------|
 |[Chant of Protection](https://play.plaidhatgames.com/ashes/card/chant-protection)|☐|☐|☑|☐|
+|[Chant of The Dead](https://play.plaidhatgames.com/ashes/card/chant-dead)|☐|☐|☑|☐|
