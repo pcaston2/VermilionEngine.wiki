@@ -9,3 +9,4 @@ This event occurs when a card must pay a cost
 |[Beast Tamer](https://play.plaidhatgames.com/ashes/card/beast-tamer)|
 |[Blackcloud Ninja](https://play.plaidhatgames.com/ashes/card/blackcloud-ninja)|
 |[Blue Jaguar](https://play.plaidhatgames.com/ashes/card/blue-jaguar)|
+|[Empower](https://play.plaidhatgames.com/ashes/card/empower)|
