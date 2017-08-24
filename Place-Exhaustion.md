@@ -14,3 +14,4 @@ This event occurs when a card places an exhaustion token
 |[Blue Jaguar](https://play.plaidhatgames.com/ashes/card/blue-jaguar)|☐|☑|☐|☐|
 |[Change Psyche](https://play.plaidhatgames.com/ashes/card/change-psyche)|☐|☑|☐|☑|
 |[Chant of Revenge](https://play.plaidhatgames.com/ashes/card/chant-revenge)|☐|☐|☑|☐|
+|[Empower](https://play.plaidhatgames.com/ashes/card/empower)|☐|☐|☑|☐|
