@@ -11,3 +11,9 @@ This event occurs when a card causes discards
 |[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☐|☑|☐|☐|☐|
 |[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☐|☐|☑|☐|☑|
 |[Empower](https://play.plaidhatgames.com/ashes/card/empower)|☐|☑|☐|☐|☑|
+
+## Triggeres ##
+
+|Card|Friendly|Enemy|
+|----|--------|-----|
+|[Enchanted Violinist](https://play.plaidhatgames.com/ashes/card/enchanted-violinist)|☐|☑|
