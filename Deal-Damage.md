@@ -15,4 +15,4 @@ This event occurs when a card deals damage directly.
 |[Blood Transfer](https://play.plaidhatgames.com/ashes/card/blood-transfer)|☐|☑|☑|
 |[Chant of Revenge](https://play.plaidhatgames.com/ashes/card/chant-revenge)|☑|☑|☑|
 |[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☑|☑|☑|
-|[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☑|☐|☐|
+|[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☐|☑|☐|
