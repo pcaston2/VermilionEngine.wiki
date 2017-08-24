@@ -11,3 +11,4 @@ This event occurs when a unit is destroyed
 |Card|
 |----|
 |[Butterfly Monk](https://play.plaidhatgames.com/ashes/card/butterfly-monk)|
+|[Chant of Revenge](https://play.plaidhatgames.com/ashes/card/chant-revenge)|
