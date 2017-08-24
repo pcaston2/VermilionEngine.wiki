@@ -13,3 +13,4 @@ This event occurs when a card deals damage directly.
 |[Blackcloud Ninja](https://play.plaidhatgames.com/ashes/card/blackcloud-ninja)|☐|☑|☑|
 |[Blood Puppet](https://play.plaidhatgames.com/ashes/card/blood-puppet)|☐|☑|☐|
 |[Blood Transfer](https://play.plaidhatgames.com/ashes/card/blood-transfer)|☐|☑|☑|
+|[Chant of Revenge](https://play.plaidhatgames.com/ashes/card/chant-revenge)|☑|☑|☑|
