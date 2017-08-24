@@ -6,7 +6,7 @@ This event occurs when a card causes discards
 |----|---------|----|----------|------|--------|
 |[Coal Roarkwin](https://play.plaidhatgames.com/ashes/card/coal-roarkwin)|☐|☑|☐|☐|☐|
 |[Saria Guideman](https://play.plaidhatgames.com/ashes/card/saria-guideman)|☑|☐|☐|☐|☑|
-|[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☐|☑|☑|☑|
+|[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☐|☑|☐|☑|☑|
 |[Chant of Protection](https://play.plaidhatgames.com/ashes/card/chant-protection)|☐|☑|☐|☐|☐|
 |[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☐|☑|☐|☐|☐|
 |[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☐|☐|☑|☐|☑|
