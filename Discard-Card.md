@@ -9,4 +9,4 @@ This event occurs when a card causes discards
 |[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☐|☑|☑|☑|
 |[Chant of Protection](https://play.plaidhatgames.com/ashes/card/chant-protection)|☐|☑|☐|☐|☐|
 |[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☐|☑|☐|☐|☐|
-|[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☐|☐|☐|☐|☑|
+|[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☐|☐|☑|☐|☑|
