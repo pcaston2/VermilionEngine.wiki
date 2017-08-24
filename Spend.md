@@ -10,3 +10,4 @@ This event occurs when a card must pay a cost
 |[Blackcloud Ninja](https://play.plaidhatgames.com/ashes/card/blackcloud-ninja)|
 |[Blue Jaguar](https://play.plaidhatgames.com/ashes/card/blue-jaguar)|
 |[Empower](https://play.plaidhatgames.com/ashes/card/empower)|
+|[Enchanted Violinist](https://play.plaidhatgames.com/ashes/card/enchanted-violinist)|
