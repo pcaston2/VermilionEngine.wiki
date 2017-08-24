@@ -16,3 +16,4 @@ This event occurs when a card deals damage directly.
 |[Chant of Revenge](https://play.plaidhatgames.com/ashes/card/chant-revenge)|☑|☑|☑|
 |[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☑|☑|☑|
 |[Cut the Strings](https://play.plaidhatgames.com/ashes/card/cut-strings)|☐|☑|☐|
+|[Emperor Lion](https://play.plaidhatgames.com/ashes/card/emperor-lion)|☑|☐|☐|
