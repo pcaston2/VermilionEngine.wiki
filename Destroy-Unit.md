@@ -8,7 +8,7 @@ This event occurs when a unit is destroyed
 |[Blood Chains](https://play.plaidhatgames.com/ashes/card/blood-chains)|☑|☐|
 |[Chant of The Dead](https://play.plaidhatgames.com/ashes/card/chant-dead)|☑|☐|
 |[Crimson Bomber](https://play.plaidhatgames.com/ashes/card/crimson-bomber)|☑|☐|
-|[Fade Away](https://play.plaidhatgames.com/ashes/card/fade-away)|☑|☑|
+|[Fade Away](https://play.plaidhatgames.com/ashes/card/fade-away)|☑|☐|
 
 ## Triggers ##
 |Card|
