@@ -10,6 +10,7 @@ This event occurs when a card is altered through an alteration card
 |[Bring Forth](https://play.plaidhatgames.com/ashes/card/bring-forth)|☑|☑|☐|
 |[Crystal Shield](https://play.plaidhatgames.com/ashes/card/crystal-shield)|☑|☑|☐|
 |[Deep Freeze](https://play.plaidhatgames.com/ashes/card/deep-freeze)|☑|☑|☐|
+|[Fade Away](https://play.plaidhatgames.com/ashes/card/fade-away)|☑|☑|☐|
 
 ##  Triggers ##
 |Card|
