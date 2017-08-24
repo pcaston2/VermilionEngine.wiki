@@ -6,6 +6,7 @@ This event occurs when a unit is destroyed
 |----|-----------|----|
 |[Brennen Blackcloud](https://play.plaidhatgames.com/ashes/card/brennen-blackcloud)|☑|☐|
 |[Blood Chains](https://play.plaidhatgames.com/ashes/card/blood-chains)|☑|☐|
+|[Chant of The Dead](https://play.plaidhatgames.com/ashes/card/chant-dead)|☑|☐|
 
 ## Triggers ##
 |Card|
