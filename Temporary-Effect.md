@@ -11,3 +11,4 @@ Temporary effects are applied during a players turn, and lasts for the remainder
 |[Beast Tamer](https://play.plaidhatgames.com/ashes/card/beast-tamer)|☐|☐|☑|☐|☐|☐|
 |[Blood Archer](https://play.plaidhatgames.com/ashes/card/blood-archer)|☐|☐|☑|☐|☐|☐|
 |[Choke](https://play.plaidhatgames.com/ashes/card/choke)|☐|☑|☑|☐|☐|☐|
+|[Empower](https://play.plaidhatgames.com/ashes/card/empower)|☐|☐|☑|☐|☐|☑|
