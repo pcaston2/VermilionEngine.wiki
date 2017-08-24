@@ -10,3 +10,4 @@ This event occurs when dice are altered, by changing sides or changing exhaustio
 |[Body Inversion](https://play.plaidhatgames.com/ashes/card/body-inversion)|☑|☐|
 |[Call Upon the Realms](https://play.plaidhatgames.com/ashes/card/call-upon-realms)|☑|☐|
 |[Chant of the Dead](https://play.plaidhatgames.com/ashes/card/chant-dead)|☑|☐|
+|[Empower](https://play.plaidhatgames.com/ashes/card/empower)|☑|☐|
