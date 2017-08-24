@@ -8,3 +8,4 @@ This event occurs when a card places wound tokens
 |[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|☑|☐|☑|
 |[Blood Archer](https://play.plaidhatgames.com/ashes/card/blood-archer)|☐|☑|☐|
 |[Blood Puppet](https://play.plaidhatgames.com/ashes/card/blood-puppet)|☑|☐|☐|
+|[Crimson Bomber](https://play.plaidhatgames.com/ashes/card/crimson-bomber)|☐|☑|☑|
