@@ -14,3 +14,4 @@ This event occurs when a card deals damage directly.
 |[Blood Puppet](https://play.plaidhatgames.com/ashes/card/blood-puppet)|☐|☑|☐|
 |[Blood Transfer](https://play.plaidhatgames.com/ashes/card/blood-transfer)|☐|☑|☑|
 |[Chant of Revenge](https://play.plaidhatgames.com/ashes/card/chant-revenge)|☑|☑|☑|
+|[Crescendo](https://play.plaidhatgames.com/ashes/card/crescendo)|☑|☑|☑|
