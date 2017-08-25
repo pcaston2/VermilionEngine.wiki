@@ -1,3 +1,6 @@
+
+This page has been [[merged|Place Token]].
+***
 # Place Exhaustion #
 This event occurs when a card places an exhaustion token
 
