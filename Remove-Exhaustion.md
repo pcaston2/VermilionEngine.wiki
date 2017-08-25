@@ -1,3 +1,7 @@
+This page has been [[merged|Remove Token]].
+
+***
+
 # Remove Exhaustion #
 This event occurs when a card removes an exhaustion token
 
