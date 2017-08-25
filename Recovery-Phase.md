@@ -4,7 +4,7 @@ The recovery phase occurs after all players have passed on their [[main action]]
 
 ## Pseudocode ##
 
-[[Recover]]
-[[Remove Exhaustion]]
-[[Exhaust Dice]]
-[[Pass First Player Token]]
+[[Recover]]  
+[[Remove Exhaustion]]  
+[[Exhaust Dice]]  
+[[Pass First Player Token]]  
