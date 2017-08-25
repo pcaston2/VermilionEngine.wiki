@@ -7,6 +7,6 @@ This occurs at the start of a game
 [[Choose Deck]]  
 [[Place Phoenixborn]]  
 [[First Five]]  
-[[Place Conuration]]  
+[[Place Conjuration]]  
 [[Place Deck]]  
 [[Place Dice]]  
