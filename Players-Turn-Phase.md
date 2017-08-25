@@ -4,6 +4,6 @@ Each player takes turns performing the player phase, until all players have cons
 
 ## Pseudocode ##
 
-_In Any Order__
-[[Main Action]]
-[[Side Action]]
+_In Any Order_  
+[[Main Action]]  
+[[Side Action]]  
