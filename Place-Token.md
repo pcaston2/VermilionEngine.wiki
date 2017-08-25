@@ -2,9 +2,6 @@
 
 Occurs when a token is placed on a card
 
-# Place Exhaustion #
-This event occurs when a card places an exhaustion token
-
 ## Triggered By ##
 |Card|Type|Phoenixborn|Unit|Ready|Alteration|Targeted|
 |----|----|-----------|----|-----|----------|--------|
@@ -22,3 +19,14 @@ This event occurs when a card places an exhaustion token
 |[Chant of Protection](https://play.plaidhatgames.com/ashes/card/chant-protection)|Status|☐|☐|☑|☐|☐|
 |[Chant of The Dead](https://play.plaidhatgames.com/ashes/card/chant-dead)|Status|☐|☐|☑|☐|☐|
 |[Deep Freeze](https://play.plaidhatgames.com/ashes/card/deep-freeze)|Status|☐|☐|☐|☑|☐|
+
+
+## Triggered By ##
+|Card|Phoenixborn|Unit|Ready|Alteration|Targeted|
+|----|-----------|----|-----|----------|--------|
+|[Odette Diamondcrest](https://play.plaidhatgames.com/ashes/card/odette-diamondcrest)|Wound|☐|☑|☐|☐|☑|
+|[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|Wound|☑|☐|☐|☐|☑|
+|[Blood Archer](https://play.plaidhatgames.com/ashes/card/blood-archer)|Wound|☐|☑|☐|☐|☐|
+|[Blood Puppet](https://play.plaidhatgames.com/ashes/card/blood-puppet)|Wound|☑|☐|☐|☐|☐|
+|[Crimson Bomber](https://play.plaidhatgames.com/ashes/card/crimson-bomber)|Wound|☐|☑|☐|☐|☑|
+|[Enchanted Violinist](https://play.plaidhatgames.com/ashes/card/enchanted-violinist)|Wound|☐|☑|☐|☐|☑|
