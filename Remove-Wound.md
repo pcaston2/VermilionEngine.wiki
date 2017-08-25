@@ -1,3 +1,7 @@
+This page has been [[merged|Remove Token]].
+
+***
+
 # Remove Wound #
 This event occurs when a card removes a wound token
 
