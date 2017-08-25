@@ -1,3 +1,8 @@
+This page has been [[merged|Place Token]].
+
+***
+
+
 # Place Wound #
 This event occurs when a card places wound tokens
 
