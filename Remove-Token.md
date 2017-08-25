@@ -4,7 +4,7 @@ Occurs when a token is removed from a card
 
 ## Triggered By ##
 |Card|Type|Phoenixborn|Unit|Ready|Alteration|Targeted|
-|----|----|-----------|----|-----|--------|
+|----|----|-----------|----|-----|----------|--------|
 |[Dimona Odinstar](https://play.plaidhatgames.com/ashes/card/dimona-odinstar)|Exhaustion|☐|☑|☐|☐|☑|
 |[Blood Transfer](https://play.plaidhatgames.com/ashes/card/blood-transfer)|Wound|☑|☑|☐|☐|☐|
 |[Butterfly Monk](https://play.plaidhatgames.com/ashes/card/butterfly-monk)|Wound|☑|☑|☐|☐|☑|
