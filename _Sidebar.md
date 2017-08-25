@@ -2,4 +2,4 @@
 ***
 [[Start]]
 ***
-[[Events]]
+[[Event]]
