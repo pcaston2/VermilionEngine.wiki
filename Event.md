@@ -14,6 +14,7 @@ Events can occur as the game advances. They serve as breakpoints and triggers fo
 [[Draw Card]]  
 [[Focus]]  
 [[Leave Play]]  
+[[Place Token]]  
 [[Prevent Damage]]  
 [[Receive Damage]]  
 [[Remove Token]]  
