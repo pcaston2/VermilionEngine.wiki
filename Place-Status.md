@@ -1,3 +1,7 @@
+This page has been [[merged|Place Token]].
+
+***
+
 # Place Status #
 This event occurs when status tokens are placed
 
