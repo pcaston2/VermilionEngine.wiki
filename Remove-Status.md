@@ -1,3 +1,7 @@
+This page has been [[merged|Remove Token]].
+
+***
+
 # Remove Status #
 This event occurs when status tokens are removed
 
