@@ -19,11 +19,6 @@ Occurs when a token is placed on a card
 |[Chant of Protection](https://play.plaidhatgames.com/ashes/card/chant-protection)|Status|☐|☐|☑|☐|☐|
 |[Chant of The Dead](https://play.plaidhatgames.com/ashes/card/chant-dead)|Status|☐|☐|☑|☐|☐|
 |[Deep Freeze](https://play.plaidhatgames.com/ashes/card/deep-freeze)|Status|☐|☐|☐|☑|☐|
-
-
-## Triggered By ##
-|Card|Phoenixborn|Unit|Ready|Alteration|Targeted|
-|----|-----------|----|-----|----------|--------|
 |[Odette Diamondcrest](https://play.plaidhatgames.com/ashes/card/odette-diamondcrest)|Wound|☐|☑|☐|☐|☑|
 |[Anguish](https://play.plaidhatgames.com/ashes/card/anguish)|Wound|☑|☐|☐|☐|☑|
 |[Blood Archer](https://play.plaidhatgames.com/ashes/card/blood-archer)|Wound|☐|☑|☐|☐|☐|
