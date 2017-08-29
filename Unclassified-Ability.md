@@ -8,3 +8,6 @@ Bring Forth
 Dread Wraith  
 Emperor Lion
 Ice Golem
+Iron Worker  
+Law of Assurance  
+Law of Sight  
