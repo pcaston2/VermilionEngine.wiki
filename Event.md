@@ -18,7 +18,7 @@ Events can occur as the game advances. They serve as breakpoints and triggers fo
 [[Place Token]]  
 [[Prevent Damage]]  
 [[Receive Damage]]  
-[[Remove from Game]]
+[[Remove from Game]]  
 [[Remove Token]]  
 [[Respark]]  
 [[Search]]  
