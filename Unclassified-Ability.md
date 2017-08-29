@@ -7,3 +7,4 @@ Body Inversion
 Bring Forth  
 Dread Wraith  
 Emperor Lion
+Ice Golem
