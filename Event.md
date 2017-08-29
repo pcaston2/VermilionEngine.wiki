@@ -12,6 +12,7 @@ Events can occur as the game advances. They serve as breakpoints and triggers fo
 [[Destroy Unit]]  
 [[Discard Card]]  
 [[Draw Card]]  
+[[Cancel]]  
 [[Focus]]  
 [[Leave Play]]  
 [[Place Token]]  
