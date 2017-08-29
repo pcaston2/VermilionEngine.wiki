@@ -15,5 +15,5 @@ Law of Sight
 Orchid Dove  
 [Reflections in the Water](https://play.plaidhatgames.com/ashes/card/reflections-water)  
 [Shield Mage](https://play.plaidhatgames.com/ashes/card/shield-mage)  
-[To Shadows](https://play.plaidhatgames.com/ashes/card/shadows)
+[To Shadows](https://play.plaidhatgames.com/ashes/card/shadows)  
 [Strange Copy](https://play.plaidhatgames.com/ashes/card/strange-copy)  
