@@ -1,8 +1,7 @@
 # Unclassified Ability #
 
 Amplify  
-Anchornaut  
-Blood Chains  
+Anchornaut    
 Body Inversion  
 Bring Forth  
 Dread Wraith  
