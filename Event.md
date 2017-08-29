@@ -3,6 +3,7 @@ Events can occur as the game advances. They serve as breakpoints and triggers fo
 
 ## List of Events ##
 [[Ability]]  
+[[Affect]]  
 [[Alter Dice]]  
 [[Attach Alteration]]  
 [[Attack]]  
