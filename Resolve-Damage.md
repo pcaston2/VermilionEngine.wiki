@@ -1,0 +1,4 @@
+# Resolve Damage #
+
+## Pseudocode ##
+[[Counter]]  
