@@ -4,6 +4,6 @@ This occurs when a player an attack on a unit
 
 ## Pseudocode ##
 [[Declare Attackers]]  
-[[Declare Target]]  
+[[Choose Target]]  
 [[Declare Blockers]]  
 [[Resolve Damage]]  
