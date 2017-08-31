@@ -4,6 +4,6 @@ Each unit deals damage to either the Phoenixborn, or the blocking unit. Blocking
 
 ## Pseudocode ##
 
-_if blocking_  
+_for each attacking unit_  
 [[Resolve Damage]]  
-_end if_
+_end for_
