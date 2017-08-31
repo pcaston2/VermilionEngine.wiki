@@ -1,5 +1,5 @@
 # Declare Attackers #
-This event occurs when attackers are declared
+This event occurs when attackers are declared. The player must choose one or more unexhausted units attack, and pushes them forward on the battlefield.
 
 ## Triggers ##
 |Card|Enemy|Friendly|
