@@ -6,4 +6,5 @@ This occurs when a player declares an attack against a Phoenixborn
 [[Declare Attackers]]  
 [[Choose Target]]  
 [[Declare Blockers]]  
+_For Each Attacking Unit_  
 [[Resolve Damage]]  
