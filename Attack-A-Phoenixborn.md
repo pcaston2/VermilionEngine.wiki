@@ -4,6 +4,6 @@ This occurs when a player declares an attack against a Phoenixborn
 
 ## Pseudocode ##
 [[Declare Attackers]]  
-[[Declare Target]]  
+[[Choose Target]]  
 [[Declare Blockers]]  
 [[Resolve Damage]]  
