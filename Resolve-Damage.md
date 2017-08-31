@@ -11,3 +11,4 @@ _else_
 _end if_  
 
 
+*If there are multiple attackers during an [[attack a Unit]] [Main Action]], the attack values are summed and [[damage]] is applied once.
