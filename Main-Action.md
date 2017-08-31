@@ -5,5 +5,6 @@ Main actions are required parts of the [[players turn phase]]. This is when the 
 ## Pseudocode ##
 _Pick One_  
 [[Pay a Main Action Cost]]  
-[[Attack Action]]  
+[[Attack A Phoenixborn]]  
+[[Attack A Unit]]  
 [[Pass]]  
