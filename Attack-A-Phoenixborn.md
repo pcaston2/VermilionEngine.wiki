@@ -1,6 +1,6 @@
 # Attack A Phoenixborn #
 
-This occurs when a player declares attackers
+This occurs when a player declares an attack against a Phoenixborn
 
 ## Pseudocode ##
 [[Declare Attackers]]  
