@@ -8,3 +8,4 @@ This occurs when a player declares an attack against a Phoenixborn
 [[Declare Blockers]]  
 _For Each Attacking Unit_  
 [[Resolve Damage]]  
+_End For Each_  
