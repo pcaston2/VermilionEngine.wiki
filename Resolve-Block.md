@@ -1,4 +1,4 @@
-# Resolve Damage #
+# Resolve Block #
 
 ## Pseudocode ##
 [[Counter]]  
