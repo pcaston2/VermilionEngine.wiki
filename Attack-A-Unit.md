@@ -5,5 +5,5 @@ This occurs when a player an attack on a unit
 ## Pseudocode ##
 [[Declare Attackers]]  
 [[Choose Target]]  
-[[Declare Blockers]]  
+[[Declare Guard]]  
 [[Resolve Damage]]  
