@@ -7,6 +7,7 @@ Occurs when an attacking unit has resolved it's defending target
 _if blocking_  
 [[Resolve Counter]]  
 _else_  
-[[Damage]] the Phoenixborn and [[place an exhaustion token|Place Token]] on the attacking unit  
+[[Damage]] the Phoenixborn and [[place an exhaustion token|Place Token]] on the attacking unit*  
 _end if_  
+
 
